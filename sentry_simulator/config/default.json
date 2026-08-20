@@ -1,0 +1,58 @@
+{
+  "receive_llc": {
+    "game_progress": 4,
+    "stage_remain_time": 300,
+    "red_blue": 0,
+    "self_hero_hp": 400,
+    "self_engineer_hp": 200,
+    "self_infantry3_hp": 300,
+    "self_infantry4_hp": 300,
+    "self_sentry_hp": 400,
+    "self_outpost_hp": 1000,
+    "self_base_hp": 5000,
+    "enemy_outpost_hp": 1000,
+    "self_pose_x": 0.0,
+    "self_pose_y": 0.0,
+    "bullets_allowance": 300,
+    "self_hero_pose_x": 0.0,
+    "self_hero_pose_y": 0.0,
+    "self_engineer_pose_x": 0.0,
+    "self_engineer_pose_y": 0.0,
+    "self_infantry3_pose_x": 0.0,
+    "self_infantry3_pose_y": 0.0,
+    "self_infantry4_pose_x": 0.0,
+    "self_infantry4_pose_y": 0.0,
+    "remain_gold": 0,
+    "recovery_buff": 0,
+    "defence_buff": 0,
+    "defence_debuff": 0,
+    "attack_buff": 0,
+    "status_info": 0,
+    "enemy_invincible": 0
+  },
+  "camera": {
+    "speed_x": [0.0, 0.0, 0.0, 0.0, 0.0],
+    "speed_y": [0.0, 0.0, 0.0, 0.0, 0.0],
+    "cameras": [
+      {"robots": [{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0}]},
+      {"robots": [{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0}]},
+      {"robots": [{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0}]},
+      {"robots": [{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0},{"id":0,"x":0.0,"y":0.0}]}
+    ]
+  },
+  "other_topics": {
+    "lock_enemy_id": 0,
+    "cmd_vel_x": 0.0,
+    "cmd_vel_y": 0.0,
+    "goal_pose_op_x": 0.0,
+    "goal_pose_op_y": 0.0,
+    "radar_goal_x": 0.0,
+    "radar_goal_y": 0.0,
+    "time_go": 0,
+    "radar_advice_stance": -1,
+    "decision_change": 2,
+    "aim_enable_nav": 0,
+    "tf_pose_x": 0.0,
+    "tf_pose_y": 0.0
+  }
+}
